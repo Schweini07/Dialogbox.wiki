@@ -6,6 +6,9 @@ You have two ways for to show a dialogbox with text:
 We'll first look into option 1.
 
 ## Writing Text in the Editor
+
+> Note: In version 0.1 this option does not work!
+
 First look into the inspector and search the Text property:
 ![](https://imgur.com/a/8hbCahs)
 Now click on it and a tab shows up were you can set the size of the array. I set it to 2:
