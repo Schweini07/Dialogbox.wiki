@@ -26,3 +26,6 @@ Do the same with the other tabs and run the scene... perfection!
 If you want to use code, simply write `$[path_to_dialogbox].show_text(["Hi", "Surprisingly, this is text!"])`.
 `[path_to_dialogbox]` is here of course, the path to your Dialogbox.
 Run the scene and voilà! It works.
+
+Example:
+![](https://i.imgur.com/4tTcLYN.png)
