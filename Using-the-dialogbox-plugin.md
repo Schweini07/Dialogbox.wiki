@@ -28,4 +28,5 @@ If you want to use code, simply write `$[path_to_dialogbox].show_text(["Hi", "Su
 Run the scene and voilà! It works.
 
 Example:
+
 ![](https://i.imgur.com/4tTcLYN.png)
