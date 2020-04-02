@@ -10,11 +10,11 @@ We'll first look into option 1.
 > Note: In version 0.1 this option does not work!
 
 First look into the inspector and search the Text property:
-![The Text property](https://imgur.com/a/8hbCahs)
+![](https://www.imgur.com/a/8hbCahs)
 Now click on it and a tab shows up were you can set the size of the array. I set it to 2:
-![](https://imgur.com/a/HWktltj)
+![](https://www.imgur.com/a/HWktltj)
 Now click on the Pencil next to the each of the tabs with the [null] text and click on String. Now can write text.
-![](https://imgur.com/a/ToDMtas)
+![](https://www.imgur.com/a/ToDMtas)
 Do the same with the other tabs and run the scene... perfection!
 
 ## Using Code
