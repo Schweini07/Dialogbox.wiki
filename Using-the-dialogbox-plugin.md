@@ -1,5 +1,5 @@
 # Using the dialogbox plugin
-You have two ways for to show a dialogbox with text:
+You have two ways to show a dialogue:
 * Writing Text in the editor
 * Using Code
 
