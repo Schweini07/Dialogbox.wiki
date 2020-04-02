@@ -9,14 +9,14 @@ We'll first look into option 1.
 
 > Note: In version 0.1 this option does not work!
 
-First look into the inspector and search the Text property:
+First look into the inspector and search for the Text property:
 
 ![](https://i.imgur.com/KGjkdZ5.png)
 
 Now click on it and a tab shows up were you can set the size of the array. I set it to 2:
 ![](https://i.imgur.com/PFkL02r.png)
 
-Now click on the Pencil next to the each of the tabs with the [null] text and click on String. Now can write text.
+Now click on the pencil next to the each of the tabs with the [null] text and click on String. Now can write text.
 
 ![](https://i.imgur.com/77LNu9I.png)
 
