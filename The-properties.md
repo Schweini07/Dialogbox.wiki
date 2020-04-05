@@ -36,3 +36,9 @@ Is only played when use_visible_characters and play_sound is true; Plays after a
 
 ### Font
 The font of the text
+
+### Use Character Frame
+If set true, there will be a frame where you can set character expressions on the right side of the dialogbox
+
+### Frame Textures
+Here you can set the textures of the character frame, more about that in the page: Character Expressions
