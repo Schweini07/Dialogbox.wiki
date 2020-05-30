@@ -1,6 +1,5 @@
 # Welcome to the Dialogbox wiki!
 
-_First of all, thank you for downloading and installing this package, this means a lot to me!_
 
 ## The design philosophy of the Dialogbox plugin
 This is an important chapter, if you want to start with the dialogbox plugin.
