@@ -6,4 +6,4 @@
 [The properties](https://github.com/Schweini07/Dialogbox/wiki/The-properties)
 
 ## Advanced Usage
-[Character Frames] (https://github.com/Schweini07/Dialogbox/wiki/Character-Frames)
+[Character Frames](https://github.com/Schweini07/Dialogbox/wiki/Character-Frames)
